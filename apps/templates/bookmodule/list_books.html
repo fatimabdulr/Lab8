@@ -1,0 +1,18 @@
+{% extends "layouts/base.html" %}
+{% load static %}
+{% block title %} List of Books {% endblock title %}
+{% block content %}
+<h1>List of Books</h1>
+
+<a href="{% url 'books.view_one_book' 1 %}"><h2>1) The Psychology of Money</h2></a>
+<img src="{% static 'book1.jpg' %}" alt="Book1 img desc" width="200" height="200">
+<hr>
+
+<a href="{% url 'books.view_one_book' 2 %}"><h2>2) How Innovation Works</h2></a>
+<img src="{% static 'book2.jpg' %}" alt="Book2 img desc" width="200" height="200">
+<hr>
+
+<a href="{% url 'books.view_one_book' 3 %}"><h2>3) 101 Essays That Will Change The Way You Think</h2></a>
+<img src="{% static 'book3.jpg' %}" alt="Book3 img desc" width="200" height="200">
+<hr>
+{% endblock content %}

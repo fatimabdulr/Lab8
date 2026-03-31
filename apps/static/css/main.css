@@ -1,0 +1,103 @@
+body {
+    font-family: Arial;
+}
+
+/*  The title for each task */
+.section-title {
+    margin-top: 30px;
+    padding: 10px;
+    background-color: #eee;
+}
+
+/* ---------- Task 1 ---------- */
+
+.link {
+    text-align: center;
+    padding: 20px;
+    display: block;
+}
+
+.box1 {
+    background-color: #a5d6a7;
+}
+
+.box2 {
+    background-color: #555;
+}
+
+.box3 {
+    background-color: black;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:link {
+    color: red;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:hover {
+    color: yellow;
+}
+
+a:active {
+    color: white;
+}
+
+/* ---------- Task 2 ---------- */
+
+#title {
+    background-color: #d6d3b5;
+    color: green;
+    padding: 15px;
+}
+
+/* ---------- Task 3 ---------- */
+
+.header {
+    background-color: #6fa8a8;
+    color: white;
+    padding: 15px;
+}
+/* task 4*/
+
+
+/* Table 1 */
+.simple-table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+.simple-table th,
+.simple-table td {
+    border: 1px solid black;
+    padding: 5px 10px;
+}
+
+/* Table 2 */
+.complex-table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+.complex-table th,
+.complex-table td {
+    border: 1px solid black;
+    padding: 8px;
+}
+
+.title {
+    text-align: center;
+    font-size: 18px;
+}
+
+.image-cell img {
+    width: 200px;
+    height: auto;
+}

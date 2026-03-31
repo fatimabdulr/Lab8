@@ -23,3 +23,7 @@ def viewbook(request, bookId):
     return render(request, 'bookmodule/one_book.html') 
 def aboutus(request): 
     return render(request, 'bookmodule/aboutus.html')
+
+
+def lab5(request):  
+    return render(request, 'books/lab5.html', {})

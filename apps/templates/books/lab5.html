@@ -1,0 +1,166 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 5</title>
+    <link rel="stylesheet" href="{% static 'css/main.css' %}">
+</head>
+
+<body>
+
+
+<!-- ================= Task 1 ================= -->
+<h2 class="section-title">Task 1: Links</h2>
+
+<div class="link box1">
+    <a href="https://qu.edu.sa" target="_blank">
+        Go to QU website (open a new tab)
+    </a>
+</div>
+
+<div class="link box2">
+    <a href="https://qu.edu.sa">
+        Go to QU website (open in the same page/tab)
+    </a>
+</div>
+
+<div class="link box3">
+    <a href="https://qu.edu.sa">
+        Go to QU website (open in the same page/tab)
+    </a>
+</div>
+
+
+<!-- ================= Task 2 ================= -->
+<h2 class="section-title">Task 2: Formatting</h2>
+
+<h1 id="title">Example of Formatting tags</h1>
+
+<p>This text has <b>subtext</b> using b tag</p>
+<p>This text has <strong>subtext</strong> using strong tag</p>
+<p>This text has <i>subtext</i> using i tag</p>
+<p>This text has <em>subtext</em> using emphasize tag</p>
+<p>This text has <small>subtext</small> using small tag</p>
+<p>This text has <mark>subtext</mark> using mark tag</p>
+<p>This text has <del>subtext</del> using del tag</p>
+<p>This text has <ins>subtext</ins> using ins tag</p>
+<p>This text has X<sub>subtext</sub> using sub tag</p>
+<p>This text has X<sup>subtext</sup> using sup tag</p>
+
+
+<!-- ================= Task 3 ================= -->
+<h2 class="section-title">Task 3: Listing</h2>
+
+<h1 class="header">The Best Features of the Internet</h1>
+
+<ul>
+    <li>You can meet new people from countries around the world.</li>
+    <li>You have access to new media as it becomes public:
+        <ul>
+            <li>New games</li>
+            <li>New applications
+                <ol>
+                    <li>For business</li>
+                    <li>For pleasure</li>
+                </ol>
+            </li>
+            <li>Around the clock news</li>
+            <li>Search engines</li>
+            <li>Shopping</li>
+            <li>Programming
+                <ol>
+                    <li>XML</li>
+                    <li>Java</li>
+                    <li>HTML5</li>
+                    <li>JavaScript</li>
+                    <li>New languages</li>
+                </ol>
+            </li>
+        </ul>
+    </li>
+    <li>Links</li>
+    <li>Keeping in touch with old friends</li>
+    <li>It's the technology of the future!</li>
+</ul>
+
+</body>
+</html>
+
+ <!-- Table 1 -->
+    <h3>Table 1: Table of Fruits and Their Prices</h3>
+    <table class="simple-table">
+        <tr>
+            <th>Fruit</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Apple</td>
+            <td>$0.25</td>
+        </tr>
+        <tr>
+            <td>Orange</td>
+            <td>$0.50</td>
+        </tr>
+        <tr>
+            <td>Banana</td>
+            <td>$1.00</td>
+        </tr>
+        <tr>
+            <td>Pineapple</td>
+            <td>$2.00</td>
+        </tr>
+        <tr>
+            <th>Total</th>
+            <th>$3.75</th>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <!-- Table 2 -->
+    <h3>Table 2: A more complex sample table</h3>
+
+    <table class="complex-table">
+        <tr>
+            <td rowspan="2" class="image-cell">
+                <img src=" {% static 'images/desert.jpg' %} " alt="desert">
+            </td>
+            <td colspan="4" class="title">
+                <strong>Camelid comparison</strong><br>
+                Approximate as of 6/2011
+            </td>
+        </tr>
+        <tr>
+            <th># of humps</th>
+            <th>Indigenous region</th>
+            <th>Spits?</th>
+            <th>Produces wool?</th>
+        </tr>
+
+        <tr>
+            <th>Dromedary</th>
+            <td>1</td>
+            <td>Arabian Peninsula</td>
+            <td>Yes</td>
+            <td>Yes</td>
+        </tr>
+
+        <tr>
+            <th>Camels (bactrian)</th>
+            <td>2</td>
+            <td>Africa/Asia</td>
+            <td>Yes</td>
+            <td>Yes</td>
+        </tr>
+
+        <tr>
+            <th>Llamas</th>
+            <td>1</td>
+            <td>Andes Mountains</td>
+            <td>Yes</td>
+            <td>Yes</td>
+        </tr>
+    </table>
+
+</body>
+</html>

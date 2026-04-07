@@ -1,5 +1,6 @@
 from django.urls import path 
 from . import views 
+app_name = "books"
 urlpatterns = [ 
     path('', views.index), 
     path('index2/<int:val1>/', views.index2),
@@ -8,5 +9,8 @@ urlpatterns = [
     path('list_books/', views.list_books, name= "books.list_books"), 
     path('<int:bookId>/', views.viewbook, name="books.view_one_book"), 
     path('aboutus/', views.aboutus, name="books.aboutus"),
-    path('html5/all/', views.lab5, name='books.html5_all')
+    path('html5/all/', views.lab5, name='books.html5_all'),
+    
+     path('search/', views.search_books, name='search_books')
 ]
+

@@ -1,22 +1,24 @@
 {% extends "layouts/base.html" %}
 {% load static %}
 
-{% block title %}Search Results{% endblock title %}
+{% block title %}Books List{% endblock title %}
 
 {% block content %}
-<h1>Search Results</h1>
 
-{% if books %}
-    <ul>
-    {% for book in books %}
-        <li>
-            <strong>{{ book.title }}</strong> by {{ book.author }}
-        </li>
+<h1>Complex Query Result</h1>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Title</th>
+    </tr>
+
+    {% for obj in books %}
+    <tr>
+        <td>{{ obj.id }}</td>
+        <td>{{ obj.title }}</td>
+    </tr>
     {% endfor %}
-    </ul>
-{% else %}
-    <p>No books found matching your search.</p>
-{% endif %}
+</table>
 
-<a href="{% url 'books:search_books' %}">Back to Search</a>
 {% endblock content %}

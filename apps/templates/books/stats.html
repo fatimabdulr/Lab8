@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Statistics</title>
+</head>
+<body>
+    <h2>Task 5: Book Aggregation Statistics</h2>
+    <hr>
+    <table border="1" cellpadding="10">
+        <tr style="background-color: #f2f2f2;">
+            <th>Statistic Item</th>
+            <th>Value</th>
+        </tr>
+        <tr>
+            <td><strong>Total Number of Books</strong></td>
+            <td>{{ stats.count }}</td>
+        </tr>
+        <tr>
+            <td><strong>Sum of All Prices</strong></td>
+            <td>{{ stats.total|floatformat:2 }}</td>
+        </tr>
+        <tr>
+            <td><strong>Average Price</strong></td>
+            <td>{{ stats.avg|floatformat:2 }}</td>
+        </tr>
+        <tr>
+            <td><strong>Maximum Price</strong></td>
+            <td>{{ stats.max }}</td>
+        </tr>
+        <tr>
+            <td><strong>Minimum Price</strong></td>
+            <td>{{ stats.min }}</td>
+        </tr>
+    </table>
+    <br>
+    <a href="/books/lab8/task1">Back to Task 1</a>
+</body>
+</html>

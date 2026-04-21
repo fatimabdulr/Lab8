@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head><title>City Statistics</title></head>
+<body>
+    <h2>Task 7: Number of Students per City</h2>
+    <table border="1" cellpadding="10">
+        <tr style="background-color: #f0f0f0;">
+            <th>City Name</th>
+            <th>Count of Students</th>
+        </tr>
+        {% for city in cities %}
+        <tr>
+            <td>{{ city.city }}</td>
+            <td>{{ city.num_students }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
